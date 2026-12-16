@@ -127,12 +127,20 @@
   \href{https://github.com/qwercxzsda}{\underline{github.com/qwercxzsda}}
 \end{center}
 
+% Keep all entries on one page while preserving the template's type sizes.
+\setlist[itemize,1]{itemsep=3pt plus 1pt minus 2pt}
+
 %-----------EDUCATION-----------
 \section{Education}
 \resumeSubHeadingListStart
   \resumeSubheading
   {Pohang University of Science and Technology (POSTECH)}{Pohang, South Korea}
   {B.S. in Computer Science; GPA: 3.88/4.30}{Feb. 2021 -- Expected Feb. 2028} % chktex 13 -- GPA: is a label, not a sentence ending.
+  \resumeSubheading
+  {Stanford University}{Stanford, CA, USA}
+  {Visiting Undergraduate, International Honors Program (IHP) $|$ GPA 3.866, 9 units}{Summer 2023}
+  \resumeProjectHeading
+  {CS\,229 Machine Learning (A$-$), CS\,148 Computer Graphics \& Imaging (A), ME\,344 High Performance Computing (A)}{}
   \resumeProjectHeading
   {\textbf{\normalsize Sejong Science High School}}{\textit{\small Feb. 2018 -- Feb. 2021}}
 \resumeSubHeadingListEnd
@@ -141,10 +149,10 @@
 \section{Projects}
 \resumeSubHeadingListStart
   \resumeProjectHeading
-  {\href{https://github.com/qwercxzsda/optichallenge-2026-reports}{\textbf{Optimization Grand Challenge 2026}} $|$ \emph{C++20, Python, OpenMP, pybind11}}{June 2026 -- Sept. 2026}
+  {\href{https://github.com/qwercxzsda/optichallenge-2026-public}{\textbf{Optimization Grand Challenge 2026}} $|$ \emph{C++20, Python, OpenMP, pybind11}}{June 2026 -- Sept. 2026}
   \resumeItemListStart
-    \resumeItem{Led team 최적화야호 to the \textbf{Expert Optimizer award (3rd Prize; KRW 10,000,000)} among 958 teams.}
-    \resumeItem{Designed a geometry engine with slabs and bit-packed tables: 2,407--12,769$\times$ faster than naive vectorized Shapely.}
+    \resumeItem{Led 최적화야호 to the \textbf{Expert Optimizer Award (3rd Prize, KRW 10M $\approx$ US\$7,500)} among 958 teams.}
+    \resumeItem{Designed a \href{https://github.com/qwercxzsda/optichallenge-2026-public/blob/main/ogc2026/baseline/src/native/cpp/geometry/packed_nfp.cpp}{\underline{geometry engine}} with slabs and bit-packed tables: \href{https://github.com/qwercxzsda/optichallenge-2026-public/blob/main/reports/README.md\#building-individual-tables}{\underline{2,407--12,769$\times$}} faster than naive vectorized Shapely.}
     \resumeItem{Combined adaptive large neighborhood search (ALNS) with cached graph reachability and the geometry engine to optimize shipyard block placement and scheduling while enforcing crane-operation precedence.}
   \resumeItemListEnd
 
@@ -191,23 +199,24 @@
   \resumeItemListEnd
 \resumeSubHeadingListEnd
 
-%-----------HONORS AND SERVICE-----------
-\section{Honors and Service}
+%-----------SCHOLARSHIPS AND MENTORING-----------
+\section{Merit-Based Scholarships and Mentoring}
 \resumeSubHeadingListStart
-  \resumeProjectHeading
-  {\textbf{Student Mentoring Program (SMP)}}{Feb. 2022 -- Dec. 2024}
-  \resumeItemListStart
-    \resumeItem{Tutored students in physics, computer science, and algorithms.}
-  \resumeItemListEnd
   \resumeProjectHeading
   {\textbf{National Science \& Technology Scholarship (이공계 국가우수장학금)}}{Aug. 2023}
   \resumeItemListStart
     \resumeItem{Awarded \textbf{full tuition through graduation} for academic achievement.}
   \resumeItemListEnd
   \resumeProjectHeading
-  {\textbf{POSTECH Global Leadership Program (GLP)}}{Mar. 2023}
+  {\textbf{POSTECH Excellence Scholarship for Stanford IHP} $|$ \textbf{KRW 5,000,000}}{Sept. 2023}
+  \resumeProjectHeading
+  {\textbf{POSTECH Travel Scholarship for CES} $|$ \textbf{KRW 3,000,000}}{Dec. 2023}
+  \resumeProjectHeading
+  {\textbf{POSTECH Global Leadership Program (GLP) Scholarship} $|$ \textbf{KRW 2,500,000}}{Mar. 2023}
+  \resumeProjectHeading
+  {\textbf{Student Mentoring Program (SMP) Scholarship} $|$ \emph{A$-$ or better required per course}}{Feb. 2022 -- Dec. 2024}
   \resumeItemListStart
-    \resumeItem{Received a \textbf{KRW 2,500,000 university scholarship} for academic achievement.}
+    \resumeItem{Tutored General Physics I\,(PHYS101), Programming and Problem Solving\,(CSED101), and Algorithms\,(CSED331).\par}
   \resumeItemListEnd
 \resumeSubHeadingListEnd
 
@@ -238,7 +247,7 @@
 % technical-report/latex/key_ideas/succeeded/01_slab_nfp/benchmark_table.tex
 % technical-report/latex/key_ideas/succeeded/01_slab_nfp/data/provenance.md
 % technical-report/latex/key_ideas/succeeded/06_cycle_lookup/implementation.tex
-% Public copy: https://github.com/qwercxzsda/optichallenge-2026-reports
+% Public copy: https://github.com/qwercxzsda/optichallenge-2026-public
 % The geometry timing compares one selected orientation pair from each of
 % six Stage 1 problems with a naive vectorized Shapely intersection-area
 % baseline. Medians of 11 runs after warm-up; parsing, validity repair,
@@ -292,8 +301,16 @@
 % Bold marks the name, entry titles, skill-category labels, rankings, awards,
 % monetary amounts, and scholarship benefits. Technical metrics and other
 % descriptive bullet text use regular weight.
-% Scholarship amounts and test scores come from the supplied CV; activity dates
-% also incorporate the user's subsequent additions and corrections.
+% Stanford Summer 2023 visitor status, units, GPA, grades, and course numbers
+% come from the transcript. Course titles are abbreviated. The user confirmed
+% participation in Stanford's International Honors Program (IHP).
+% The Stanford IHP and CES scholarship amounts and payment months follow
+% the supplied POSTECH records. English names are descriptive.
+% Other scholarships and test scores follow the supplied CV and user updates.
+% The user confirmed that the scholarships were merit-based. SMP selection
+% notices required at least an A- in the relevant course. The undergraduate
+% program also considered GPA, the application, and prior mentoring.
+% SMP assignment emails confirm PHYS101, CSED101, and CSED331.
 % User confirmed: Computer Vision Laboratory, September--December 2024;
 % Student Mentoring Program, February 2022--December 2024.
 % No employment title, publication, citizenship, phone, or LinkedIn is invented.
